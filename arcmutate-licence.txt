@@ -1,0 +1,7 @@
+#Licence file for arcmutate mutation testing https://www.arcmutate.com
+#Fri Jun 12 09:14:00 BST 2026
+expires=29/07/2026
+keyVersion=1
+packages=com.ing.workshop.*
+signature=TmzsAlcdUkIvXkJphb03Z6TfRQO6EexJU+yEJhnnOevzesXQFAOuSeGYhCGy41bVbzfpR1AQHcPoxfOSvpmPg9bB3eryQQicF/e4WV6wftiH6EEAcTETgGtMGwakHG/OnVGcvEGhr/QDtFD+r/kPtHilok8sM6mYOezUcd1mdio\=
+type=COMMERCIAL
