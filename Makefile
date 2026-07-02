@@ -13,7 +13,7 @@ mutate-all:
 	./mvnw clean test-compile -Ppitest
 
 mutate-diff:
-	./mvnw -Dfeatures="+GIT(from[master])" clean test-compile -Ppitest
+	./mvnw -Dfeatures="+GIT(from[main])" clean test-compile -Ppitest
 
 mutate-local:
-	./mvnw -Dfeatures="+GIT" clean test-compile -Ppitest
+	./mvnw -Dfeatures="+GIT_mixed" clean test-compile -Ppitest
