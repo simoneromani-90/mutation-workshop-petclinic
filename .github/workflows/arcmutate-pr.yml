@@ -2,7 +2,7 @@
 # Run pitest and update github in a single step. This simple flow can be used for projects where all PRs come from
 # branches in the repo. For OSS projects where PRs come from forks, the more complex two stage flow must be used
 #
-name: pull request CI
+name: Arcmutate PR CI
 on:
   pull_request:
 
