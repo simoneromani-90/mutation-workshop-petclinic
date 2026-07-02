@@ -17,6 +17,7 @@ package com.ing.workshop.petclinic.owner;
 
 import java.time.LocalDate;
 import java.util.Collection;
+import java.util.Collections;
 import java.util.Objects;
 import java.util.Optional;
 
@@ -60,7 +61,7 @@ class PetController {
 
 	@ModelAttribute("types")
 	public Collection<PetType> populatePetTypes() {
-		return this.types.findPetTypes();
+		return this.types.findPetTypes() == null ? Collections.emptyList() : this.types.findPetTypes();
 	}
 
 	@ModelAttribute("owner")
